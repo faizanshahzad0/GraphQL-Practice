@@ -1,6 +1,7 @@
 import { ApolloServer } from "@apollo/server";
 import { userResolvers } from "./user/index.js";
 
+// GraphQL Server
 const CreateGraphqlServer = async () => {
   const Server = new ApolloServer({
     typeDefs: `
